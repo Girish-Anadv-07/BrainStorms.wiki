@@ -13,7 +13,6 @@ The project has six proposed phases, with the first three phases completed prior
 4) Additional fine-tuning of model on Refined data
 5) Training of new model from scratch on refined data for comparison
 6) Paper publication and Additional final refinement and model deployment on BrainForge or other web service
-
 ## About the Project
 ### Umbrella Project
 * BrainVis/BrainForge
@@ -22,7 +21,7 @@ The project has six proposed phases, with the first three phases completed prior
 ### Expected Background
 * Graduate-level project. Familiarity with Python, Linear Algebra, Calculus and Intro statistics required. Basic familiarity with Deep Learning is also recommended. Familiarity with PyTorch or an equivalent deep learning library would be useful. Background in Computer Vision would help immensely.
 ### Primary Point of Contact
-* Brad Baker (bbaker43@gsu.edu )
+* Brad Baker (bbaker43@gsu.edu)
 ### Supervisor
 * H. Jeremy Bockholt, Vince Calhoun
 ## References and External Resources
